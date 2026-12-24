@@ -1,0 +1,63 @@
+{
+  "extracted_at": "2026-12-24T01:59:20+00:00",
+  "source": "WideWorldImporters-Full.bak, microsoft/sql-server-samples release wide-world-importers-v1.0",
+  "license": "MIT",
+  "tables": {
+    "suppliers": {
+      "rows": 13,
+      "sha256": "950f457e24bb6c0d73230979c52cda9fc460b13e3033d8cfd36182148801be92"
+    },
+    "purchase_orders": {
+      "rows": 2074,
+      "sha256": "fe6b1055e6a62b4a724cd57c6c3b955d922e33a4a93e6a2fba5e2ec53af0989a"
+    },
+    "purchase_order_lines": {
+      "rows": 8367,
+      "sha256": "60bbbb1bc4e9467403c836761b015934bac0a1fee5c542235b739f49eeef733f"
+    },
+    "supplier_transactions": {
+      "rows": 2438,
+      "sha256": "ebd40315f9a2c801a27c95c908b0d9f9371889395e0ca40676ccf37c9f657f69"
+    },
+    "stock_items": {
+      "rows": 227,
+      "sha256": "43db9de6516196de8745fd8ff8c42bbc228f407c1233bb3ed23141d33a15a580"
+    },
+    "stock_item_groups": {
+      "rows": 442,
+      "sha256": "f02f852395ee535b1d06446ce502e79a61013931f7891380f43a1e6783b1a983"
+    },
+    "stock_item_holdings": {
+      "rows": 227,
+      "sha256": "7b55f775845c0a90072e6de861ed2597490e9e6f5fe11c6b43f48f654b7f812b"
+    },
+    "stock_item_transactions": {
+      "rows": 236667,
+      "sha256": "3a337b7aad7f73e41fae99a75937dcebe37dfbd82012acb3abca437289b8cf56"
+    },
+    "transaction_types": {
+      "rows": 13,
+      "sha256": "cf8ed35de87d11bb3e98a7ca6c6bfb3e9e8e3a1f1aeb38aed162d2187a779f8b"
+    },
+    "orders": {
+      "rows": 73595,
+      "sha256": "618b4720fcac5d3f4370a373ca50b65b2994caed717fea1af9c176f4e33d8eba"
+    },
+    "order_lines": {
+      "rows": 231412,
+      "sha256": "1dbfae115de59df15fdc1f6fc79ba0f79757ec023615c14601722b6b71ca25c3"
+    },
+    "invoices": {
+      "rows": 70510,
+      "sha256": "ede945100b6b6ccb0b8159dec74c85be35a37cd5528976ced24d7804b87239ad"
+    },
+    "invoice_lines": {
+      "rows": 228265,
+      "sha256": "1fff76486732f1c59b0e3cece8ac6da8bc9ea73b7f53eb21076916990cbd85d1"
+    },
+    "customers": {
+      "rows": 663,
+      "sha256": "111f5d99f696b8a5eeb3f72d387d5cab08698c79e54b822dd80ee25571e73d41"
+    }
+  }
+}
