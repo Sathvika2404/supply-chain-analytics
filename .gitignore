@@ -1,0 +1,25 @@
+# Raw source data: re-download with etl/download_data.py (checksum-verified)
+data/raw/
+*.7z
+# Local build artefacts
+build/
+*.duckdb
+*.duckdb.wal
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Power BI working files: commit screenshots, not your .pbix, until reviewed
+*.pbix
+*.pbit
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Secrets (never commit)
+.env
+*.key
+# Excel lock files
+~$*.xlsx
