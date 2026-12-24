@@ -1,0 +1,154 @@
+{
+  "snapshot_date": "2016-05-31",
+  "items": 227,
+  "ledger_exception_items": 9,
+  "customer_orders": 66057,
+  "orders_all": 73595,
+  "order_lines": 231412,
+  "otif_rate": 0.8892627112222474,
+  "in_full_rate": 0.8895499341477815,
+  "first_delivery_on_time_rate": 0.9997726273665701,
+  "split_orders": 7296,
+  "backorder_lines": 7651,
+  "backorder_line_share_exception_items": 0.9783034897399033,
+  "backorder_order_late_rate": 1.0,
+  "non_backorder_order_late_rate": 0.0002273726334298404,
+  "avg_days_to_complete_split": 70.207779886148,
+  "median_days_to_complete_split": 8.0,
+  "open_orders": 3147,
+  "open_customer_orders": 3085,
+  "open_backorders": 3080,
+  "open_backorder_value": 5354719.199999999,
+  "open_backorder_median_age_days": 393.0,
+  "open_backorders_over_365_days": 1637,
+  "open_backorder_customers": 653,
+  "procurement_spend": 946715166.4999998,
+  "procurement_spend_share_exception_items": 0.9996716704126024,
+  "revenue": 172261341.19999963,
+  "revenue_share_exception_items": 0.02737822930639073,
+  "gross_profit": 85729180.89999977,
+  "exception_receipt_units": 139392817.0,
+  "exception_issue_units": 378541.0,
+  "exception_on_hand_units": 251,
+  "inventory_value": 475279296.35,
+  "excess_value": 449349962.25,
+  "median_days_of_supply_reconciling": 5731.412265949415,
+  "supplier_count_used": 7,
+  "top2_supplier_spend_share": 0.9998294502869358,
+  "po_on_time_rate": 1.0,
+  "avg_actual_lead_days": 1.438741325675999,
+  "avg_promised_lead_days": 19.4103023783913,
+  "avg_master_lead_days": 9.819768136727621,
+  "validation": [
+    {
+      "check_name": "every raw order line is in fact_order_lines exactly once",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "every order resolves to a root customer order",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "customer orders = orders that are not backorders",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "order value in fact_order_lines = raw quantity x price (to the cent)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "customer order value sums to order-line value",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "at most one invoice per order",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "every PO line in fact_purchase_lines",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "PO spend = ordered outers x price (to the cent)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "every stock movement in item_ledger",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "stock issues = invoiced quantity (each invoice line issues stock once)",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "reconciling items: rebuilt May-2016 closing stock = on-hand",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "reconciling items: rebuilt stock never negative",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "every fact key in its dimension",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a02 backorder shares sum to 100%",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "a04 band items sum to all items",
+      "severity": "error",
+      "failures": 0
+    },
+    {
+      "check_name": "DQ items whose stock ledger does not reconcile to on-hand (implied opening stock < 0)",
+      "severity": "warn",
+      "failures": 9
+    },
+    {
+      "check_name": "DQ orders never invoiced (open at snapshot)",
+      "severity": "warn",
+      "failures": 3085
+    },
+    {
+      "check_name": "DQ PO lines received short (received < ordered)",
+      "severity": "warn",
+      "failures": 9
+    },
+    {
+      "check_name": "DQ PO lines never received",
+      "severity": "warn",
+      "failures": 9
+    },
+    {
+      "check_name": "DQ PO lines received after the promised date",
+      "severity": "warn",
+      "failures": 0
+    },
+    {
+      "check_name": "DQ items with item-master lead time above every observed receipt",
+      "severity": "warn",
+      "failures": 227
+    },
+    {
+      "check_name": "DQ items at or below reorder level",
+      "severity": "warn",
+      "failures": 2
+    }
+  ]
+}

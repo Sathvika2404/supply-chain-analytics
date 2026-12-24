@@ -1,0 +1,10 @@
+order_type,lateness_band,delivered_orders,median_days_late
+Backorder,1 1-7 days,2315,1.0
+Backorder,2 8-30 days,667,14.0
+Backorder,3 31-90 days,464,53.0
+Backorder,4 Over 90 days,1009,197.0
+Complete,0 On time,58678,0.0
+Complete,1 1-7 days,6,1.0
+Split (part shipped),0 On time,7278,0.0
+Split (part shipped),1 1-7 days,7,2.0
+Split (part shipped),4 Over 90 days,2,217.0

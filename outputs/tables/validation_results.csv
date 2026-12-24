@@ -1,0 +1,23 @@
+check_name,severity,failures
+every raw order line is in fact_order_lines exactly once,error,0
+every order resolves to a root customer order,error,0
+customer orders = orders that are not backorders,error,0
+order value in fact_order_lines = raw quantity x price (to the cent),error,0
+customer order value sums to order-line value,error,0
+at most one invoice per order,error,0
+every PO line in fact_purchase_lines,error,0
+PO spend = ordered outers x price (to the cent),error,0
+every stock movement in item_ledger,error,0
+stock issues = invoiced quantity (each invoice line issues stock once),error,0
+reconciling items: rebuilt May-2016 closing stock = on-hand,error,0
+reconciling items: rebuilt stock never negative,error,0
+every fact key in its dimension,error,0
+a02 backorder shares sum to 100%,error,0
+a04 band items sum to all items,error,0
+DQ items whose stock ledger does not reconcile to on-hand (implied opening stock < 0),warn,9
+DQ orders never invoiced (open at snapshot),warn,3085
+DQ PO lines received short (received < ordered),warn,9
+DQ PO lines never received,warn,9
+DQ PO lines received after the promised date,warn,0
+DQ items with item-master lead time above every observed receipt,warn,227
+DQ items at or below reorder level,warn,2

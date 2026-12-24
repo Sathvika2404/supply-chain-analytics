@@ -1,0 +1,228 @@
+stock_item_id,stock_item_name,supplier_name,ledger_status,receipt_units,issue_units,adjustment_units,on_hand_units,implied_opening_units,receipts_per_unit_issued,received_spend,po_lines,backorder_lines
+1,USB missile launcher (Green),The Phone Company,Reconciles,88.0,5869.0,0.0,175609,181390.0,0.014994036462770489,836.0,1,0
+2,USB rocket launcher (Gray),The Phone Company,Reconciles,83.0,6048.0,0.0,165538,171503.0,0.013723544973544973,788.5,1,0
+3,Office cube periscope (Black),The Phone Company,Reconciles,150.0,56160.0,0.0,253190,309200.0,0.002670940170940171,1687.5,1,0
+4,USB food flash drive - sushi roll,The Phone Company,Reconciles,104.0,5826.0,0.0,208109,213831.0,0.017851012701682115,1248.0,1,2
+5,USB food flash drive - hamburger,The Phone Company,Reconciles,99.0,5571.0,3.0,199064,204533.0,0.017770597738287562,1188.0,1,0
+6,USB food flash drive - hot dog,The Phone Company,Reconciles,98.0,5573.0,0.0,196995,202470.0,0.017584783778934146,1176.0,1,0
+7,USB food flash drive - pizza slice,The Phone Company,Reconciles,102.0,5539.0,-5.0,205295,210737.0,0.018414876331467774,1224.0,1,1
+8,USB food flash drive - dim sum 10 drive variety pack,The Phone Company,Reconciles,204.0,5537.0,0.0,412277,417610.0,0.036843055806393354,18054.0,1,1
+9,USB food flash drive - banana,The Phone Company,Reconciles,96.0,5697.0,-2.0,192749,198352.0,0.01685097419694576,1152.0,1,0
+10,USB food flash drive - chocolate bar,The Phone Company,Reconciles,111.0,5769.0,0.0,222572,228230.0,0.01924076963078523,1332.0,1,2
+11,USB food flash drive - cookie,The Phone Company,Reconciles,102.0,5762.0,0.0,203148,208808.0,0.01770218674071503,1224.0,1,1
+12,USB food flash drive - donut,The Phone Company,Reconciles,101.0,5951.0,0.0,200406,206256.0,0.016971937489497563,1212.0,1,1
+13,USB food flash drive - shrimp cocktail,The Phone Company,Reconciles,99.0,6204.0,0.0,197453,203558.0,0.015957446808510637,1188.0,1,0
+14,USB food flash drive - fortune cookie,The Phone Company,Reconciles,97.0,5827.0,0.0,192358,198088.0,0.01664664492877982,1164.0,1,0
+15,USB food flash drive - dessert 10 drive variety pack,The Phone Company,Reconciles,196.0,5884.0,-2.0,398290,403980.0,0.03331067301155676,17346.0,1,0
+16,DBA joke mug - mind if I join you? (White),Graphic Design Institute,Reconciles,28.0,6136.0,0.0,51836,57944.0,0.0045632333767926985,126.0,1,0
+17,DBA joke mug - mind if I join you? (Black),Graphic Design Institute,Reconciles,33.0,5402.0,0.0,62428,67797.0,0.006108848574601999,148.5,1,1
+18,DBA joke mug - daaaaaa-ta (White),Graphic Design Institute,Reconciles,46.0,6014.0,0.0,89207,95175.0,0.007648819421350183,207.0,1,1
+19,DBA joke mug - daaaaaa-ta (Black),Graphic Design Institute,Reconciles,36.0,5724.0,0.0,68800,74488.0,0.006289308176100629,162.0,1,0
+20,DBA joke mug - you might be a DBA if (White),Graphic Design Institute,Reconciles,35.0,5733.0,0.0,66722,72420.0,0.006105006105006105,157.5,1,0
+21,DBA joke mug - you might be a DBA if (Black),Graphic Design Institute,Reconciles,36.0,5845.0,-9.0,68683,74501.0,0.006159110350727117,162.0,1,0
+22,DBA joke mug - it depends (White),Graphic Design Institute,Reconciles,38.0,5922.0,4.0,72747,78627.0,0.006416751097602162,171.0,1,0
+23,DBA joke mug - it depends (Black),Graphic Design Institute,Reconciles,30.0,5827.0,0.0,56283,62080.0,0.005148446885189634,135.0,1,0
+24,DBA joke mug - I will get you in order (White),Graphic Design Institute,Reconciles,31.0,5585.0,-10.0,57083,62647.0,0.005550581915846016,139.5,1,0
+25,DBA joke mug - I will get you in order (Black),Graphic Design Institute,Reconciles,26.0,5827.0,0.0,47106,52907.0,0.004461987300497683,117.0,1,0
+26,DBA joke mug - SELECT caffeine FROM mug (White),Graphic Design Institute,Reconciles,33.0,5797.0,0.0,61071,66835.0,0.0056925996204933585,148.5,1,0
+27,DBA joke mug - SELECT caffeine FROM mug (Black),Graphic Design Institute,Reconciles,26.0,5471.0,3.0,47747,53189.0,0.004752330469749589,117.0,1,0
+28,DBA joke mug - two types of DBAs (White),Graphic Design Institute,Reconciles,29.0,6062.0,0.0,53851,59884.0,0.004783899703068294,130.5,1,0
+29,DBA joke mug - two types of DBAs (Black),Graphic Design Institute,Reconciles,42.0,5767.0,0.0,80978,86703.0,0.007282816022195249,189.0,1,0
+30,Developer joke mug - Oct 31 = Dec 25 (White),Graphic Design Institute,Reconciles,27.0,5718.0,0.0,49248,54939.0,0.00472193074501574,121.5,1,0
+31,Developer joke mug - Oct 31 = Dec 25 (Black),Graphic Design Institute,Reconciles,42.0,5814.0,0.0,79604,85376.0,0.007223942208462332,189.0,1,1
+32,Developer joke mug - that's a hardware problem (White),Graphic Design Institute,Reconciles,26.0,6085.0,0.0,47512,53571.0,0.0042728019720624484,117.0,1,0
+33,Developer joke mug - that's a hardware problem (Black),Graphic Design Institute,Reconciles,32.0,5956.0,0.0,60005,65929.0,0.005372733378106112,144.0,1,0
+34,Developer joke mug - fun was unexpected at this time (White),Graphic Design Institute,Reconciles,35.0,6075.0,0.0,65583,71623.0,0.005761316872427984,157.5,1,0
+35,Developer joke mug - fun was unexpected at this time (Black),Graphic Design Institute,Reconciles,40.0,6086.0,0.0,75803,81849.0,0.006572461386789352,180.0,1,0
+36,Developer joke mug - when your hammer is C++ (White),Graphic Design Institute,Reconciles,27.0,5824.0,0.0,49459,55256.0,0.004635989010989011,121.5,1,0
+37,Developer joke mug - when your hammer is C++ (Black),Graphic Design Institute,Reconciles,33.0,5559.0,0.0,61318,66844.0,0.0059363194819212085,148.5,1,0
+38,Developer joke mug - inheritance is the OO way to become wealthy (White),Graphic Design Institute,Reconciles,31.0,5612.0,0.0,58431,64012.0,0.005523877405559516,139.5,1,0
+39,Developer joke mug - inheritance is the OO way to become wealthy (Black),Graphic Design Institute,Reconciles,35.0,6111.0,0.0,66353,72429.0,0.0057273768613974796,157.5,1,0
+40,"Developer joke mug - (hip, hip, array) (White)",Graphic Design Institute,Reconciles,43.0,6054.0,0.0,82969,88980.0,0.007102741988767757,193.5,1,0
+41,"Developer joke mug - (hip, hip, array) (Black)",Graphic Design Institute,Reconciles,41.0,5741.0,0.0,79138,84838.0,0.007141612959414736,184.5,1,1
+42,Developer joke mug - understanding recursion requires understanding recursion (White),Graphic Design Institute,Reconciles,33.0,5964.0,4.0,61075,67002.0,0.005533199195171026,148.5,1,0
+43,Developer joke mug - understanding recursion requires understanding recursion (Black),Graphic Design Institute,Reconciles,32.0,5560.0,2.0,59174,64700.0,0.0057553956834532375,144.0,1,0
+44,Developer joke mug - there are 10 types of people in the world (White),Graphic Design Institute,Reconciles,40.0,5952.0,0.0,76861,82773.0,0.006720430107526882,180.0,1,0
+45,Developer joke mug - there are 10 types of people in the world (Black),Graphic Design Institute,Reconciles,29.0,5612.0,0.0,54430,60013.0,0.005167498218104063,130.5,1,0
+46,Developer joke mug - a foo walks into a bar (White),Graphic Design Institute,Reconciles,44.0,5632.0,0.0,85243,90831.0,0.0078125,198.0,1,1
+47,Developer joke mug - a foo walks into a bar (Black),Graphic Design Institute,Reconciles,31.0,5811.0,0.0,57652,63432.0,0.00533471003269661,139.5,1,0
+48,Developer joke mug - this code was generated by a tool (White),Graphic Design Institute,Reconciles,35.0,6044.0,-2.0,65779,71790.0,0.005790866975512905,157.5,1,0
+49,Developer joke mug - this code was generated by a tool (Black),Graphic Design Institute,Reconciles,28.0,5617.0,0.0,51545,57134.0,0.004984867366921844,126.0,1,0
+50,Developer joke mug - old C developers never die (White),Graphic Design Institute,Reconciles,42.0,5874.0,0.0,81085,86917.0,0.007150153217568948,189.0,1,1
+51,Developer joke mug - old C developers never die (Black),Graphic Design Institute,Reconciles,26.0,5572.0,1.0,47656,53201.0,0.00466618808327351,117.0,1,0
+52,IT joke mug - keyboard not found … press F1 to continue (White),Graphic Design Institute,Reconciles,28.0,5690.0,0.0,51289,56951.0,0.00492091388400703,126.0,1,0
+53,IT joke mug - keyboard not found … press F1 to continue (Black),Graphic Design Institute,Reconciles,31.0,5706.0,0.0,58061,63736.0,0.005432877672625307,139.5,1,1
+54,IT joke mug - that behavior is by design (White),Graphic Design Institute,Reconciles,49.0,5647.0,0.0,95786,101384.0,0.00867717372055959,220.5,1,1
+55,IT joke mug - that behavior is by design (Black),Graphic Design Institute,Reconciles,43.0,5880.0,-5.0,83130,88972.0,0.007312925170068027,193.5,1,1
+56,IT joke mug - hardware: part of the computer that can be kicked (White),Graphic Design Institute,Reconciles,32.0,5781.0,0.0,59403,65152.0,0.005535374502681197,144.0,1,0
+57,IT joke mug - hardware: part of the computer that can be kicked (Black),Graphic Design Institute,Reconciles,38.0,5921.0,3.0,72743,78623.0,0.006417834825198446,171.0,1,0
+58,RC toy sedan car with remote control (Black) 1/50 scale,Northwind Electric Cars,Reconciles,87.0,5888.0,0.0,174043,179844.0,0.014775815217391304,1087.5,1,0
+59,RC toy sedan car with remote control (Red) 1/50 scale,Northwind Electric Cars,Reconciles,95.0,5519.0,0.0,190946,196370.0,0.017213263272331945,1187.5,1,0
+60,RC toy sedan car with remote control (Blue) 1/50 scale,Northwind Electric Cars,Reconciles,83.0,5780.0,0.0,165484,171181.0,0.014359861591695501,1037.5,1,0
+61,RC toy sedan car with remote control (Green) 1/50 scale,Northwind Electric Cars,Reconciles,83.0,5869.0,0.0,163823,169609.0,0.014142102572840348,1037.5,1,0
+62,RC toy sedan car with remote control (Yellow) 1/50 scale,Northwind Electric Cars,Reconciles,92.0,5703.0,0.0,180856,186467.0,0.016131860424338066,1150.0,1,0
+63,RC toy sedan car with remote control (Pink) 1/50 scale,Northwind Electric Cars,Reconciles,95.0,5583.0,0.0,190886,196374.0,0.017015941250223893,1187.5,1,0
+64,RC vintage American toy coupe with remote control (Red) 1/50 scale,Northwind Electric Cars,Reconciles,106.0,5960.0,0.0,213248,219102.0,0.01778523489932886,1590.0,1,1
+65,RC vintage American toy coupe with remote control (Black) 1/50 scale,Northwind Electric Cars,Reconciles,83.0,5919.0,0.0,164183,170019.0,0.014022638959283663,1245.0,1,0
+66,RC big wheel monster truck with remote control (Black) 1/50 scale,Northwind Electric Cars,Reconciles,88.0,5679.0,0.0,172525,178116.0,0.015495685860186653,1364.0,1,0
+67,Ride on toy sedan car (Black) 1/12 scale,Northwind Electric Cars,Reconciles,48.0,5688.0,0.0,93588,99228.0,0.008438818565400843,6960.0,1,0
+68,Ride on toy sedan car (Red) 1/12 scale,Northwind Electric Cars,Reconciles,47.0,5788.0,0.0,90953,96694.0,0.008120248790601244,6815.0,1,0
+69,Ride on toy sedan car (Blue) 1/12 scale,Northwind Electric Cars,Reconciles,50.0,5881.0,0.0,96791,102622.0,0.008501955449753443,7250.0,1,0
+70,Ride on toy sedan car (Green) 1/12 scale,Northwind Electric Cars,Reconciles,43.0,5646.0,3.0,83287,88887.0,0.007616011335458732,6235.0,1,0
+71,Ride on toy sedan car (Yellow) 1/12 scale,Northwind Electric Cars,Reconciles,57.0,5859.0,0.0,112020,117822.0,0.00972862263184844,8265.0,1,0
+72,Ride on toy sedan car (Pink) 1/12 scale,Northwind Electric Cars,Reconciles,59.0,5865.0,0.0,116147,121953.0,0.010059676044330775,8555.0,1,1
+73,Ride on vintage American toy coupe (Red) 1/12 scale,Northwind Electric Cars,Reconciles,55.0,5658.0,0.0,106477,112080.0,0.009720749381406858,8525.0,1,1
+74,Ride on vintage American toy coupe (Black) 1/12 scale,Northwind Electric Cars,Reconciles,42.0,6110.0,-3.0,80341,86412.0,0.006873977086743044,6510.0,1,0
+75,Ride on big wheel monster truck (Black) 1/12 scale,Northwind Electric Cars,Reconciles,43.0,5770.0,0.0,80823,86550.0,0.007452339688041595,8815.0,1,0
+76,"""The Gu"" red shirt XML tag t-shirt (White) 3XS","Fabrikam, Inc.",Reconciles,96.0,68892.0,0.0,129929,198725.0,0.0013934854554955582,672.0,1,1
+77,"""The Gu"" red shirt XML tag t-shirt (White) XXS","Fabrikam, Inc.",Ledger exception,17361552.0,23328.0,0.0,27,-17338197.0,744.2366255144033,121530864.0,965,847
+78,"""The Gu"" red shirt XML tag t-shirt (White) XS","Fabrikam, Inc.",Ledger exception,18709344.0,23196.0,0.0,16,-18686132.0,806.5763062597,130965408.0,960,870
+79,"""The Gu"" red shirt XML tag t-shirt (White) S","Fabrikam, Inc.",Reconciles,48.0,74280.0,0.0,24895,99127.0,0.0006462035541195477,336.0,1,1
+80,"""The Gu"" red shirt XML tag t-shirt (White) M","Fabrikam, Inc.",Ledger exception,8637912.0,47100.0,0.0,20,-8590792.0,183.39515923566879,60465384.0,933,873
+81,"""The Gu"" red shirt XML tag t-shirt (White) L","Fabrikam, Inc.",Reconciles,84.0,67200.0,0.0,106773,173889.0,0.00125,588.0,1,1
+82,"""The Gu"" red shirt XML tag t-shirt (White) XL","Fabrikam, Inc.",Reconciles,36.0,67680.0,-4.0,6706,74354.0,0.0005319148936170213,270.0,1,1
+83,"""The Gu"" red shirt XML tag t-shirt (White) XXL","Fabrikam, Inc.",Reconciles,216.0,71904.0,0.0,224185,295873.0,0.0030040053404539386,1620.0,2,3
+84,"""The Gu"" red shirt XML tag t-shirt (White) 3XL","Fabrikam, Inc.",Reconciles,36.0,69132.0,0.0,5439,74535.0,0.0005207429265752473,288.0,1,1
+85,"""The Gu"" red shirt XML tag t-shirt (White) 4XL","Fabrikam, Inc.",Reconciles,60.0,68052.0,0.0,56210,124202.0,0.0008816787162757891,480.0,1,1
+86,"""The Gu"" red shirt XML tag t-shirt (White) 5XL","Fabrikam, Inc.",Ledger exception,18101604.0,23268.0,0.0,3,-18078333.0,777.9613202681795,144812832.0,958,927
+87,"""The Gu"" red shirt XML tag t-shirt (White) 6XL","Fabrikam, Inc.",Reconciles,60.0,70584.0,0.0,53392,123916.0,0.0008500510030601836,480.0,1,0
+88,"""The Gu"" red shirt XML tag t-shirt (White) 7XL","Fabrikam, Inc.",Reconciles,108.0,75336.0,0.0,148350,223578.0,0.0014335775724753105,918.0,1,1
+89,"""The Gu"" red shirt XML tag t-shirt (Black) 3XS","Fabrikam, Inc.",Reconciles,72.0,67428.0,0.0,81703,149059.0,0.0010678056593699946,504.0,1,1
+90,"""The Gu"" red shirt XML tag t-shirt (Black) XXS","Fabrikam, Inc.",Reconciles,72.0,73104.0,0.0,75663,148695.0,0.000984898227183191,504.0,1,1
+91,"""The Gu"" red shirt XML tag t-shirt (Black) XS","Fabrikam, Inc.",Reconciles,72.0,72384.0,0.0,76373,148685.0,0.0009946949602122016,504.0,1,1
+92,"""The Gu"" red shirt XML tag t-shirt (Black) S","Fabrikam, Inc.",Reconciles,72.0,66876.0,0.0,82253,149057.0,0.0010766194150367845,504.0,1,1
+93,"""The Gu"" red shirt XML tag t-shirt (Black) M","Fabrikam, Inc.",Reconciles,168.0,69192.0,0.0,277914,346938.0,0.002428026361429067,1176.0,1,2
+94,"""The Gu"" red shirt XML tag t-shirt (Black) L","Fabrikam, Inc.",Reconciles,108.0,66432.0,0.0,157255,223579.0,0.0016257225433526012,756.0,1,1
+95,"""The Gu"" red shirt XML tag t-shirt (Black) XL","Fabrikam, Inc.",Ledger exception,9247260.0,46500.0,0.0,48,-9200712.0,198.8658064516129,69354450.0,963,859
+96,"""The Gu"" red shirt XML tag t-shirt (Black) XXL","Fabrikam, Inc.",Reconciles,228.0,68616.0,0.0,402445,470833.0,0.003322840153899965,1710.0,1,2
+97,"""The Gu"" red shirt XML tag t-shirt (Black) 3XL","Fabrikam, Inc.",Reconciles,288.0,69252.0,0.0,525771,594735.0,0.004158724657771617,2304.0,1,2
+98,"""The Gu"" red shirt XML tag t-shirt (Black) 4XL","Fabrikam, Inc.",Ledger exception,18860832.0,23244.0,-3.0,25,-18837560.0,811.4279814145586,150886656.0,954,890
+99,"""The Gu"" red shirt XML tag t-shirt (Black) 5XL","Fabrikam, Inc.",Reconciles,168.0,65796.0,0.0,282132,347760.0,0.002553346708006566,1344.0,1,3
+100,"""The Gu"" red shirt XML tag t-shirt (Black) 6XL","Fabrikam, Inc.",Reconciles,168.0,70080.0,0.0,277863,347775.0,0.002397260273972603,1344.0,1,2
+101,"""The Gu"" red shirt XML tag t-shirt (Black) 7XL","Fabrikam, Inc.",Reconciles,60.0,72636.0,0.0,51036,123612.0,0.0008260366760284157,510.0,1,1
+102,Alien officer hoodie (Black) XL,"Fabrikam, Inc.",Reconciles,6.0,5728.0,0.0,6702,12424.0,0.001047486033519553,102.0,1,0
+103,Alien officer hoodie (Black) XXL,"Fabrikam, Inc.",Reconciles,9.0,5583.0,0.0,13020,18594.0,0.0016120365394948952,153.0,1,0
+104,Alien officer hoodie (Black) 3XL,"Fabrikam, Inc.",Reconciles,10.0,6121.0,0.0,14596,20707.0,0.0016337199803953602,170.0,1,0
+105,Alien officer hoodie (Black) 4XL,"Fabrikam, Inc.",Reconciles,14.0,5717.0,0.0,23213,28916.0,0.0024488368025188034,238.0,1,1
+106,Alien officer hoodie (Black) 5XL,"Fabrikam, Inc.",Reconciles,8.0,5549.0,0.0,10874,16415.0,0.0014417012074247613,136.0,1,0
+107,Superhero action jacket (Blue) 3XS,"Fabrikam, Inc.",Reconciles,8.0,5698.0,0.0,10843,16533.0,0.001404001404001404,152.0,1,0
+108,Superhero action jacket (Blue) XXS,"Fabrikam, Inc.",Reconciles,6.0,6039.0,0.0,6342,12375.0,0.0009935419771485345,114.0,1,0
+109,Superhero action jacket (Blue) XS,"Fabrikam, Inc.",Reconciles,16.0,6085.0,0.0,27052,33121.0,0.002629416598192276,304.0,1,1
+110,Superhero action jacket (Blue) S,"Fabrikam, Inc.",Reconciles,12.0,5426.0,0.0,19426,24840.0,0.0022115739034279398,228.0,1,0
+111,Superhero action jacket (Blue) M,"Fabrikam, Inc.",Reconciles,7.0,6014.0,0.0,8498,14505.0,0.0011639507815098104,154.0,1,0
+112,Superhero action jacket (Blue) L,"Fabrikam, Inc.",Reconciles,8.0,5464.0,0.0,11076,16532.0,0.0014641288433382138,176.0,1,0
+113,Superhero action jacket (Blue) XL,"Fabrikam, Inc.",Reconciles,6.0,5373.0,3.0,7057,12421.0,0.0011166945840312675,132.0,1,0
+114,Superhero action jacket (Blue) XXL,"Fabrikam, Inc.",Reconciles,6.0,5404.0,0.0,6971,12369.0,0.0011102886750555144,132.0,1,0
+115,Superhero action jacket (Blue) 3XL,"Fabrikam, Inc.",Reconciles,11.0,5879.0,0.0,16909,22777.0,0.0018710665079095085,264.0,1,0
+116,Superhero action jacket (Blue) 4XL,"Fabrikam, Inc.",Reconciles,8.0,5546.0,0.0,10988,16526.0,0.00144248106743599,192.0,1,0
+117,Superhero action jacket (Blue) 5XL,"Fabrikam, Inc.",Reconciles,10.0,5843.0,0.0,14824,20657.0,0.0017114495978093444,240.0,1,0
+118,Dinosaur battery-powered slippers (Green) S,"Fabrikam, Inc.",Reconciles,31.0,5843.0,1.0,58218,64029.0,0.005305493753208968,248.0,1,0
+119,Dinosaur battery-powered slippers (Green) M,"Fabrikam, Inc.",Reconciles,27.0,6023.0,0.0,49638,55634.0,0.004482815872488793,216.0,1,0
+120,Dinosaur battery-powered slippers (Green) L,"Fabrikam, Inc.",Reconciles,36.0,6127.0,0.0,68104,74195.0,0.005875632446548066,288.0,1,1
+121,Dinosaur battery-powered slippers (Green) XL,"Fabrikam, Inc.",Reconciles,22.0,5987.0,-4.0,39597,45566.0,0.003674628361449808,187.0,1,0
+122,Ogre battery-powered slippers (Green) S,"Fabrikam, Inc.",Reconciles,22.0,5924.0,0.0,38905,44807.0,0.003713706954760297,176.0,1,0
+123,Ogre battery-powered slippers (Green) M,"Fabrikam, Inc.",Reconciles,25.0,5950.0,0.0,45839,51764.0,0.004201680672268907,200.0,1,0
+124,Ogre battery-powered slippers (Green) L,"Fabrikam, Inc.",Reconciles,23.0,5933.0,0.0,40953,46863.0,0.0038766222821506827,184.0,1,0
+125,Ogre battery-powered slippers (Green) XL,"Fabrikam, Inc.",Reconciles,22.0,5852.0,-5.0,39732,45567.0,0.0037593984962406013,187.0,1,0
+126,Plush shark slippers (Gray) S,"Fabrikam, Inc.",Reconciles,24.0,5648.0,0.0,44071,49695.0,0.00424929178470255,192.0,1,0
+127,Plush shark slippers (Gray) M,"Fabrikam, Inc.",Reconciles,23.0,5702.0,0.0,41393,47072.0,0.004033672395650649,184.0,1,0
+128,Plush shark slippers (Gray) L,"Fabrikam, Inc.",Reconciles,34.0,5607.0,0.0,64026,69599.0,0.006063848760477974,272.0,1,1
+129,Plush shark slippers (Gray) XL,"Fabrikam, Inc.",Reconciles,27.0,5814.0,0.0,49855,55642.0,0.0046439628482972135,229.5,1,0
+130,Furry gorilla with big eyes slippers (Black) S,"Fabrikam, Inc.",Reconciles,32.0,5816.0,0.0,60311,66095.0,0.005502063273727648,256.0,1,1
+131,Furry gorilla with big eyes slippers (Black) M,"Fabrikam, Inc.",Reconciles,21.0,5798.0,0.0,37392,43169.0,0.0036219385995170748,168.0,1,0
+132,Furry gorilla with big eyes slippers (Black) L,"Fabrikam, Inc.",Reconciles,24.0,5943.0,4.0,43436,49351.0,0.004038364462392731,192.0,1,0
+133,Furry gorilla with big eyes slippers (Black) XL,"Fabrikam, Inc.",Reconciles,30.0,5782.0,0.0,56220,61972.0,0.005188516084399862,255.0,1,0
+134,Animal with big feet slippers (Brown) S,"Fabrikam, Inc.",Reconciles,23.0,5654.0,0.0,41994,47625.0,0.004067916519278387,184.0,1,0
+135,Animal with big feet slippers (Brown) M,"Fabrikam, Inc.",Reconciles,21.0,5625.0,3.0,37481,43082.0,0.0037333333333333333,168.0,1,0
+136,Animal with big feet slippers (Brown) L,"Fabrikam, Inc.",Reconciles,22.0,5785.0,0.0,39284,45047.0,0.0038029386343993088,176.0,1,0
+137,Animal with big feet slippers (Brown) XL,"Fabrikam, Inc.",Reconciles,25.0,6048.0,0.0,45624,51647.0,0.004133597883597883,212.5,1,0
+138,Furry animal socks (Pink) S,"Fabrikam, Inc.",Reconciles,276.0,69876.0,0.0,501745,571345.0,0.00394985402713378,414.0,1,2
+139,Furry animal socks (Pink) M,"Fabrikam, Inc.",Reconciles,96.0,71460.0,0.0,126418,197782.0,0.001343408900083963,144.0,1,1
+140,Furry animal socks (Pink) L,"Fabrikam, Inc.",Reconciles,312.0,68328.0,0.0,570360,638376.0,0.0045662100456621,468.0,1,3
+141,Furry animal socks (Pink) XL,"Fabrikam, Inc.",Reconciles,192.0,69324.0,0.0,328315,397447.0,0.0027696036004846805,288.0,1,1
+142,Halloween zombie mask (Light Brown) S,"Fabrikam, Inc.",Reconciles,192.0,71016.0,3.0,323812,394633.0,0.0027036160865157146,3648.0,1,1
+143,Halloween zombie mask (Light Brown) M,"Fabrikam, Inc.",Reconciles,216.0,67008.0,0.0,378187,444979.0,0.0032234957020057307,4104.0,1,1
+144,Halloween zombie mask (Light Brown) L,"Fabrikam, Inc.",Reconciles,216.0,64104.0,-4.0,379166,443058.0,0.0033695245226506927,4104.0,1,1
+145,Halloween zombie mask (Light Brown) XL,"Fabrikam, Inc.",Reconciles,156.0,72372.0,0.0,248519,320735.0,0.002155529762891726,2964.0,1,1
+146,Halloween skull mask (Gray) S,"Fabrikam, Inc.",Reconciles,192.0,70416.0,0.0,327221,397445.0,0.0027266530334014998,2880.0,1,1
+147,Halloween skull mask (Gray) M,"Fabrikam, Inc.",Reconciles,204.0,68040.0,0.0,354456,422292.0,0.002998236331569665,3060.0,1,1
+148,Halloween skull mask (Gray) L,"Fabrikam, Inc.",Reconciles,168.0,73896.0,0.0,274041,347769.0,0.0022734654108476776,2520.0,1,1
+149,Halloween skull mask (Gray) XL,"Fabrikam, Inc.",Reconciles,144.0,68676.0,0.0,229551,298083.0,0.0020968023763760267,2160.0,1,0
+150,Pack of 12 action figures (variety),"Contoso, Ltd.",Reconciles,18.0,5559.0,0.0,31743,37284.0,0.0032379924446842958,99.0,1,0
+151,Pack of 12 action figures (male),"Contoso, Ltd.",Reconciles,21.0,5638.0,0.0,37881,43498.0,0.0037247250798155373,115.5,1,1
+152,Pack of 12 action figures (female),"Contoso, Ltd.",Reconciles,18.0,5998.0,0.0,31300,37280.0,0.0030010003334444814,99.0,1,0
+153,Small sized bubblewrap roll 10m,"Litware, Inc.",Reconciles,110.0,57900.0,0.0,168635,226425.0,0.0018998272884283246,242.0,1,1
+154,Medium sized bubblewrap roll 20m,"Litware, Inc.",Reconciles,80.0,59840.0,0.0,105320,165080.0,0.001336898395721925,800.0,1,1
+155,Large sized bubblewrap roll 50m,"Litware, Inc.",Reconciles,240.0,54030.0,0.0,440171,493961.0,0.004441976679622432,3120.0,1,3
+156,10 mm Double sided bubble wrap 10m,"Litware, Inc.",Reconciles,110.0,54960.0,0.0,172675,227525.0,0.0020014556040756915,825.0,1,1
+157,10 mm Double sided bubble wrap 20m,"Litware, Inc.",Reconciles,50.0,55810.0,0.0,46925,102685.0,0.0008958967926894822,700.0,1,1
+158,10 mm Double sided bubble wrap 50m,"Litware, Inc.",Reconciles,40.0,56600.0,-4.0,26193,82757.0,0.0007067137809187279,2240.0,1,0
+159,20 mm Double sided bubble wrap 10m,"Litware, Inc.",Reconciles,50.0,54240.0,0.0,48746,102936.0,0.0009218289085545723,400.0,1,1
+160,20 mm Double sided bubble wrap 20m,"Litware, Inc.",Reconciles,150.0,59160.0,4.0,250461,309467.0,0.002535496957403651,2250.0,1,2
+161,20 mm Double sided bubble wrap 50m,"Litware, Inc.",Reconciles,200.0,57540.0,0.0,188962,246302.0,0.003475842891901286,3200.0,2,2
+162,32 mm Double sided bubble wrap 10m,"Litware, Inc.",Reconciles,160.0,61280.0,0.0,269785,330905.0,0.0026109660574412533,1584.0,1,1
+163,32 mm Double sided bubble wrap 20m,"Litware, Inc.",Reconciles,80.0,57530.0,0.0,108019,165469.0,0.0013905788284373371,1120.0,1,1
+164,32 mm Double sided bubble wrap 50m,"Litware, Inc.",Reconciles,60.0,55270.0,0.0,68906,124116.0,0.001085579880586213,3540.0,1,1
+165,10 mm Anti static bubble wrap (Blue) 10m,"Litware, Inc.",Reconciles,120.0,61000.0,0.0,187313,248193.0,0.0019672131147540984,2040.0,1,2
+166,10 mm Anti static bubble wrap (Blue) 20m,"Litware, Inc.",Reconciles,100.0,57270.0,0.0,149668,206838.0,0.001746114894360049,2300.0,1,1
+167,10 mm Anti static bubble wrap (Blue) 50m,"Litware, Inc.",Reconciles,180.0,63930.0,0.0,308519,372269.0,0.0028155795401220087,8100.0,1,3
+168,20 mm Anti static bubble wrap (Blue) 10m,"Litware, Inc.",Reconciles,80.0,52600.0,0.0,112946,165466.0,0.001520912547528517,960.0,1,1
+169,20 mm Anti static bubble wrap (Blue) 20m,"Litware, Inc.",Reconciles,60.0,54860.0,3.0,68707,123504.0,0.001093693036820999,1260.0,1,1
+170,20 mm Anti static bubble wrap (Blue) 50m,"Litware, Inc.",Reconciles,160.0,56820.0,0.0,274265,330925.0,0.0028159098908834917,8800.0,1,2
+171,32 mm Anti static bubble wrap (Blue) 10m,"Litware, Inc.",Reconciles,90.0,58120.0,0.0,128136,186166.0,0.0015485203028217482,1440.0,1,1
+172,32 mm Anti static bubble wrap (Blue) 20m,"Litware, Inc.",Reconciles,170.0,60420.0,0.0,291347,351597.0,0.0028136378682555446,3910.0,1,2
+173,32 mm Anti static bubble wrap (Blue) 50m,"Litware, Inc.",Reconciles,80.0,60800.0,0.0,103958,164678.0,0.0013157894736842105,3760.0,1,1
+174,Bubblewrap dispenser (Black) 1.5m,"Litware, Inc.",Reconciles,7.0,5501.0,0.0,8879,14373.0,0.0012724959098345755,770.0,1,1
+175,Bubblewrap dispenser (Blue) 1.5m,"Litware, Inc.",Reconciles,10.0,5486.0,2.0,15106,20580.0,0.0018228217280349982,1100.0,1,1
+176,Bubblewrap dispenser (Red) 1.5m,"Litware, Inc.",Reconciles,23.0,6108.0,0.0,41251,47336.0,0.003765553372626064,2530.0,1,3
+177,Shipping carton (Brown) 413x285x187mm,"Litware, Inc.",Reconciles,425.0,147675.0,0.0,58292,205542.0,0.002877941425427459,233.75,2,2
+178,Shipping carton (Brown) 500x310x310mm,"Litware, Inc.",Reconciles,125.0,141025.0,3.0,117043,257940.0,0.0008863676653075696,137.5,1,1
+179,Shipping carton (Brown) 229x229x229mm,"Litware, Inc.",Reconciles,175.0,146375.0,-1.0,214030,360231.0,0.0011955593509820667,96.25,1,1
+180,Shipping carton (Brown) 279x254x217mm,"Litware, Inc.",Reconciles,275.0,143675.0,0.0,318572,461972.0,0.0019140421089263965,165.0,2,1
+181,Shipping carton (Brown) 356x229x229mm,"Litware, Inc.",Reconciles,100.0,142525.0,0.0,64432,206857.0,0.0007016312927556569,56.0,1,1
+182,Shipping carton (Brown) 457x279x279mm,"Litware, Inc.",Reconciles,225.0,139575.0,0.0,326007,465357.0,0.0016120365394948952,135.0,1,0
+183,Shipping carton (Brown) 480x270x320mm,"Litware, Inc.",Reconciles,100.0,144775.0,-1.0,62224,206900.0,0.0006907269901571404,120.0,1,1
+184,Shipping carton (Brown) 305x305x305mm,"Litware, Inc.",Ledger exception,11389775.0,110075.0,0.0,38,-11279662.0,103.47285941403588,21640572.5,567,553
+185,Shipping carton (Brown) 356x356x279mm,"Litware, Inc.",Reconciles,425.0,152125.0,0.0,723037,874737.0,0.002793755135579293,446.25,1,3
+186,Shipping carton (Brown) 457x457x457mm,"Litware, Inc.",Reconciles,275.0,144950.0,0.0,422709,567384.0,0.0018972059330803726,302.5,1,1
+187,Express post box 5kg (White) 350x280x130mm,"Litware, Inc.",Reconciles,575.0,149825.0,0.0,1034169,1183419.0,0.0038378107792424497,258.75,1,3
+188,3 kg Courier post bag (White) 300x190x95mm,"Litware, Inc.",Reconciles,175.0,152375.0,0.0,208903,361103.0,0.0011484823625922888,63.0,1,1
+189,Clear packaging tape 48mmx75m,"Litware, Inc.",Reconciles,338.0,158626.0,0.0,324375,482663.0,0.0021307982297983936,574.6,2,2
+190,Clear packaging tape 48mmx100m,"Litware, Inc.",Reconciles,80.0,114500.0,0.0,50246,164666.0,0.0006986899563318777,144.0,1,1
+191,Black and orange fragile despatch tape 48mmx75m,"Litware, Inc.",Reconciles,432.0,207324.0,0.0,686530,893422.0,0.0020836950859524223,777.5999999999999,1,2
+192,Black and orange fragile despatch tape 48mmx100m,"Litware, Inc.",Reconciles,396.0,193680.0,0.0,618169,811453.0,0.0020446096654275093,910.8,1,2
+193,Black and orange glass with care despatch tape 48mmx75m,"Litware, Inc.",Ledger exception,25068888.0,58200.0,0.0,50,-25010638.0,430.73690721649484,40110220.79999999,897,785
+194,Black and orange glass with care despatch tape  48mmx100m,"Litware, Inc.",Reconciles,168.0,142632.0,0.0,204993,347457.0,0.001177856301531213,336.0,1,1
+195,Black and orange handle with care despatch tape  48mmx75m,"Litware, Inc.",Reconciles,96.0,139056.0,0.0,59592,198552.0,0.0006903693476009665,124.8,1,1
+196,Black and orange handle with care despatch tape  48mmx100m,"Litware, Inc.",Reconciles,384.0,137880.0,0.0,654741,792237.0,0.00278503046127067,768.0,1,1
+197,Black and orange this way up despatch tape 48mmx75m,"Litware, Inc.",Reconciles,192.0,134184.0,0.0,263108,397100.0,0.0014308710427472723,326.4,1,2
+198,Black and orange this way up despatch tape  48mmx100m,"Litware, Inc.",Reconciles,96.0,143784.0,0.0,54862,198550.0,0.0006676681689200467,187.2,1,1
+199,Black and yellow heavy despatch tape  48mmx75m,"Litware, Inc.",Reconciles,1320.0,143184.0,0.0,5447,147311.0,0.00921890714046262,1980.0,9,9
+200,Black and yellow heavy despatch tape 48mmx100m,"Litware, Inc.",Reconciles,144.0,142032.0,0.0,56445,198333.0,0.001013856032443393,345.6,2,2
+201,Red and white urgent despatch tape 48mmx75m,"Litware, Inc.",Reconciles,144.0,143304.0,0.0,153241,296401.0,0.0010048568079048736,230.39999999999998,1,1
+202,Red and white urgent  heavy despatch tape  48mmx100m,"Litware, Inc.",Reconciles,96.0,130008.0,2.0,68654,198564.0,0.0007384160974709249,196.8,1,1
+203,Tape dispenser (Black),"Litware, Inc.",Reconciles,90.0,57700.0,4.0,4253,61859.0,0.001559792027729636,1530.0,2,2
+204,Tape dispenser (Red),"Litware, Inc.",Ledger exception,12015650.0,23630.0,-4.0,24,-11991992.0,508.49132458738893,204266050.0,933,881
+205,Tape dispenser (Blue),"Litware, Inc.",Reconciles,110.0,57920.0,-5.0,169152,226967.0,0.001899171270718232,1870.0,1,2
+206,Permanent marker black 5mm nib (Black) 5mm,"Litware, Inc.",Reconciles,180.0,66120.0,0.0,306414,372354.0,0.0027223230490018148,306.0,1,0
+207,Permanent marker blue 5mm nib (Blue) 5mm,"Litware, Inc.",Reconciles,156.0,71928.0,0.0,250156,321928.0,0.0021688355021688356,265.2,1,0
+208,Permanent marker red 5mm nib (Red) 5mm,"Litware, Inc.",Reconciles,156.0,69144.0,0.0,251435,320423.0,0.0022561610551891705,265.2,1,0
+209,Packing knife with metal insert blade (Yellow) 9mm,"Litware, Inc.",Reconciles,65.0,30350.0,0.0,104161,134446.0,0.00214168039538715,58.5,1,1
+210,Packing knife with metal insert blade (Yellow) 18mm,"Litware, Inc.",Reconciles,75.0,27030.0,0.0,128179,155134.0,0.002774694783573807,90.0,1,1
+211,Small 9mm replacement blades 9mm,"Litware, Inc.",Reconciles,160.0,57050.0,0.0,273217,330107.0,0.0028045574057843996,416.0,1,2
+212,Large  replacement blades 18mm,"Litware, Inc.",Reconciles,150.0,60660.0,0.0,248979,309489.0,0.002472799208704253,307.5,1,1
+213,Air cushion film 200mmx100mm 325m,"Litware, Inc.",Reconciles,13.0,5975.0,0.0,20946,26908.0,0.0021757322175732217,455.0,1,0
+214,Air cushion film 200mmx200mm 325m,"Litware, Inc.",Reconciles,11.0,6097.0,0.0,16642,22728.0,0.0018041659832704609,594.0,1,0
+215,Air cushion machine (Blue),"Litware, Inc.",Reconciles,18.0,5849.0,0.0,12530,18361.0,0.003077449136604548,20520.0,2,2
+216,Void fill 100 L bag (White) 100L,"Litware, Inc.",Reconciles,50.0,55320.0,0.0,47902,103172.0,0.0009038322487346348,300.0,1,1
+217,Void fill 200 L bag (White) 200L,"Litware, Inc.",Reconciles,90.0,56420.0,0.0,128916,185246.0,0.0015951790145338532,1440.0,1,1
+218,Void fill 300 L bag (White) 300L,"Litware, Inc.",Reconciles,130.0,57280.0,0.0,107072,164222.0,0.0022695530726256985,2340.0,2,2
+219,Void fill 400 L bag (White) 400L,"Litware, Inc.",Reconciles,80.0,57430.0,0.0,108124,165474.0,0.0013930001741250218,2080.0,1,1
+220,Novelty chilli chocolates 250g,A Datum Corporation,Reconciles,432.0,17136.0,0.0,90360,107064.0,0.025210084033613446,2052.0,1,0
+221,Novelty chilli chocolates 500g,A Datum Corporation,Reconciles,228.0,9012.0,0.0,48228,57012.0,0.02529960053262317,1995.0,1,0
+222,Chocolate beetles 250g,A Datum Corporation,Reconciles,984.0,20424.0,0.0,69336,88776.0,0.0481786133960047,4674.0,2,1
+223,Chocolate echidnas 250g,A Datum Corporation,Reconciles,744.0,15504.0,0.0,74256,89016.0,0.047987616099071206,3534.0,2,0
+224,Chocolate frogs 250g,A Datum Corporation,Reconciles,336.0,14976.0,0.0,67488,82128.0,0.022435897435897436,1596.0,1,0
+225,Chocolate sharks 250g,A Datum Corporation,Reconciles,552.0,15840.0,0.0,119560,134848.0,0.03484848484848485,2622.0,1,1
+226,White chocolate snow balls 250g,A Datum Corporation,Reconciles,720.0,18408.0,0.0,155856,173544.0,0.03911342894393742,3420.0,1,2
+227,White chocolate moon rocks 250g,A Datum Corporation,Reconciles,1080.0,16056.0,0.0,245352,260328.0,0.06726457399103139,5130.0,1,4

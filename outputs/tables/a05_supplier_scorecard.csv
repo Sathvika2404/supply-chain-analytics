@@ -1,0 +1,8 @@
+supplier_id,supplier_name,supplier_category,purchase_orders,po_lines,items_bought,ordered_spend,spend_share,on_time_rate,avg_actual_lead_days,avg_promised_lead_days,avg_master_lead_days,unit_fill_rate,short_received_lines,open_lines,spend_on_exception_items
+1,A Datum Corporation,Novelty Goods Supplier,5,10,8,25023.0,2.643139234001064e-05,1.0,1.1,15.3,3.0,1.0,0,0,0.0
+2,"Contoso, Ltd.",Novelty Goods Supplier,1,3,3,313.5,3.3114500653771874e-07,1.0,1.0,14.0,2.0,1.0,0,0,0.0
+4,"Fabrikam, Inc.",Clothing Supplier,1055,5802,74,679696728.0,0.7179527190980096,1.0,1.443409247757074,19.299379524301965,7.041365046535677,0.9976024889563883,6,6,679646100.0
+5,Graphic Design Institute,Novelty Goods Supplier,13,42,42,6489.0,6.8542263075701965e-06,1.0,1.380952380952381,16.0,12.0,1.0,0,0,0.0
+7,"Litware, Inc.",Packaging Supplier,985,2477,67,266856976.5000001,0.28187673118892626,1.0,1.4341147938561034,19.781994348001614,16.272103350827614,0.9971448285531904,3,3,266758231.9000001
+10,Northwind Electric Cars,Toy Supplier,10,18,18,78816.5,8.325260098175473e-05,1.0,1.2222222222222223,16.333333333333332,14.0,1.0,0,0,0.0
+12,The Phone Company,Novelty Goods Supplier,5,15,15,50820.0,5.368034842821967e-05,1.0,1.1333333333333333,18.0,14.0,1.0,0,0,0.0
