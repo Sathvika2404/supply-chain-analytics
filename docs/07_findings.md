@@ -3,17 +3,17 @@
 Period: Jan 2013 – May 2016; snapshot 31 May 2016. All figures from `outputs/results.json` and
 `outputs/tables/`, re-computed in `tests/` and reconciled in Power BI (30/30).
 
-## 1. One in nine customer orders fails OTIF, and the failure is always a backorder
+## 1. One in nine customer orders fails OTIF, almost always because of a backorder
 - **88.9%** of 66,057 customer orders shipped on time and in full; the in-full rate slipped from 89.7% (2013) to
   88.6% (2016).
-- First shipments are almost never late (99.98% on time). Every OTIF failure comes from a **split order**: 7,296
-  orders shipped partly, with the rest on backorder.
-- Backorders are where the waiting happens: 99.9% of delivered backorders arrived after the expected date; split orders
+- First shipments are almost never late (99.98% on time). **99.8% of OTIF failures (7,296 of 7,307) are split
+  orders** shipped partly with the rest on backorder; the other 11 are 6 late complete orders and 5 never shipped.
+- Backorders are where the waiting happens: every delivered backorder (100%) arrived after the expected date; split orders
   took a median 8 days but an average 70 days to complete (a long tail: 1,009 backorders arrived more than 90 days late).
 
 ## 2. Nine items cause almost all backorders
-- **97.8%** of 7,651 backordered lines come from 9 of 227 items (4%): seven "The Gu" t-shirt variants, a tape
-  dispenser and a shipping carton/despatch tape.
+- **97.8%** of 7,651 backordered lines come from 9 of 227 items (4%): six "The Gu" t-shirt variants, a shipping
+  carton, despatch tape and a tape dispenser.
 - **3,080 backorders are still open**, worth $5.35M, with a median age of 393 days (1,637 older than a year), and
   **653 of 663 customers** are waiting on at least one.
 

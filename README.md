@@ -10,8 +10,8 @@ plus a stock-ledger reconciliation that turned out to be the main story.
 > reporting anomalies instead of cleaning them away, are the point.
 
 ## Executive summary
-- **OTIF is 88.9%** across 66,057 customer orders. First shipments are almost never late (99.98%); every failure is
-  a split order with a backorder, and delivered backorders were late 99.9% of the time.
+- **OTIF is 88.9%** across 66,057 customer orders. First shipments are almost never late (99.98%); 99.8% of failures
+  are split orders with a backorder, and every delivered backorder arrived late.
 - **Nine of 227 items cause 97.8% of backordered lines.** 3,080 backorders worth $5.35M are still open (median age
   393 days), affecting 653 of 663 customers.
 - **The same nine items take 99.97% of $946.7M procurement spend, and their stock ledger doesn't reconcile:**
