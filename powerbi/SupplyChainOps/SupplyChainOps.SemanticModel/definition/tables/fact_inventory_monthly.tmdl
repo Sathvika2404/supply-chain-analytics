@@ -1,0 +1,50 @@
+table fact_inventory_monthly
+
+	column stock_item_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: stock_item_id
+
+	column month_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column receipt_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: receipt_units
+
+	column issue_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: issue_units
+
+	column adjustment_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: adjustment_units
+
+	column closing_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: closing_units
+
+	column closing_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: closing_value
+
+	partition fact_inventory_monthly = m
+		mode: import
+		source =
+				// fact_inventory_monthly: source data/processed/fact_inventory_monthly.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_inventory_monthly.parquet"))
+				in
+				    Source
+

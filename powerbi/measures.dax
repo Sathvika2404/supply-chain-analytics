@@ -1,0 +1,94 @@
+// =============================================================================
+// DAX measure library: Supply Chain & Procurement (WideWorldImporters, simulated data, USD)
+// Loaded into the native report (powerbi/SupplyChainOps/) by powerbi/build_pbip.py.
+// Each measure mirrors a SQL definition in sql/ and is checked against it by powerbi/reconciliation/
+// (see KPI_RECONCILIATION_CHECKLIST.md).
+// =============================================================================
+
+
+// ---------------------------------------------------------------- [1 Fulfilment]
+// Customer order = an original order; its backorders roll up to it (sql/02_model.sql, fact_customer_orders).
+Customer Orders = COUNTROWS ( fact_customer_orders )
+Split Orders = SUM ( fact_customer_orders[is_split] )
+In-Full Rate = 1 - DIVIDE ( [Split Orders], [Customer Orders] )
+// AVERAGE ignores blanks, exactly like SQL AVG ignores NULLs (orders not yet due are blank).
+OTIF Rate = AVERAGE ( fact_customer_orders[is_otif] )
+First Delivery On-Time Rate = AVERAGE ( fact_customer_orders[is_first_delivery_on_time] )
+Order Value = SUM ( fact_customer_orders[order_value] )
+Order Lines = COUNTROWS ( fact_order_lines )
+Backordered Lines = SUM ( fact_order_lines[is_backorder_line] )
+Backorder Line Rate = DIVIDE ( [Backordered Lines], [Order Lines] )
+// Share of all backordered lines: removes the item filter from the denominator (Pareto charts).
+Backorder Line Share = DIVIDE ( [Backordered Lines], CALCULATE ( [Backordered Lines], REMOVEFILTERS ( dim_stock_item ) ) )
+Avg Days to Complete (split) = CALCULATE ( AVERAGE ( fact_customer_orders[days_to_complete] ), KEEPFILTERS ( fact_customer_orders[is_split] = 1 ) )
+Median Days to Complete (split) = CALCULATE ( MEDIAN ( fact_customer_orders[days_to_complete] ), KEEPFILTERS ( fact_customer_orders[is_split] = 1 ) )
+Open Backorders =
+    CALCULATE (
+        DISTINCTCOUNT ( fact_order_lines[order_id] ),
+        KEEPFILTERS ( fact_order_lines[is_open] = 1 ),
+        KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" )
+    )
+Open Backorder Value =
+    CALCULATE (
+        SUM ( fact_order_lines[line_value] ),
+        KEEPFILTERS ( fact_order_lines[is_open] = 1 ),
+        KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" )
+    )
+Customers Waiting =
+    CALCULATE (
+        DISTINCTCOUNT ( fact_order_lines[customer_id] ),
+        KEEPFILTERS ( fact_order_lines[is_open] = 1 ),
+        KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" )
+    )
+Oldest Open Backorder = CALCULATE ( MIN ( fact_order_lines[order_date] ), KEEPFILTERS ( fact_order_lines[is_open] = 1 ), KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" ) )
+Delivered Orders (band) = SUM ( a08_late_delivery_distribution[delivered_orders] )
+
+// ---------------------------------------------------------------- [2 Inventory]
+// Stock position at the snapshot (31 May 2016), valued at the current cost price.
+Items = COUNTROWS ( dim_stock_item )
+Ledger Exception Items = CALCULATE ( [Items], KEEPFILTERS ( dim_stock_item[ledger_status] = "Ledger exception" ) )
+On Hand Units = SUM ( dim_stock_item[on_hand_units] )
+Inventory Value = SUM ( dim_stock_item[inventory_value] )
+// Excess = stock beyond 12 months of demand at the last 365 days' sales rate.
+Excess Inventory Value = SUM ( dim_stock_item[excess_value] )
+Excess Share = DIVIDE ( [Excess Inventory Value], [Inventory Value] )
+Median Days of Supply = CALCULATE ( MEDIAN ( dim_stock_item[days_of_supply] ), KEEPFILTERS ( dim_stock_item[ledger_status] = "Reconciles" ) )
+// What-if: the carrying-cost rate is an assumption chosen on the slicer (default 20%), not data.
+Carrying Cost Rate = SELECTEDVALUE ( param_carrying_cost[carrying_cost_rate], 0.20 )
+Annual Carrying Cost of Excess (scenario) = [Excess Inventory Value] * [Carrying Cost Rate]
+Revenue = SUM ( fact_sales_lines[revenue] )
+COGS = SUM ( fact_sales_lines[cogs] )
+Gross Profit = SUM ( fact_sales_lines[gross_profit] )
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+// Turnover is measured on the 218 items whose ledger reconciles (month-end stock can only be rebuilt for them).
+COGS (reconciling items) = CALCULATE ( [COGS], KEEPFILTERS ( dim_stock_item[ledger_status] = "Reconciles" ) )
+Months with Stock = CALCULATE ( DISTINCTCOUNT ( fact_inventory_monthly[month_start] ), NOT ISBLANK ( fact_inventory_monthly[closing_value] ) )
+Avg Inventory Value (month-end) =
+    AVERAGEX (
+        VALUES ( dim_date[month_start] ),
+        CALCULATE ( SUM ( fact_inventory_monthly[closing_value] ), KEEPFILTERS ( dim_stock_item[ledger_status] = "Reconciles" ) )
+    )
+Inventory Turnover = DIVIDE ( [COGS (reconciling items)], [Avg Inventory Value (month-end)] )
+Annualised Turnover = DIVIDE ( [Inventory Turnover] * 12, [Months with Stock] )
+Days Inventory Outstanding = DIVIDE ( 365, [Annualised Turnover] )
+
+// ---------------------------------------------------------------- [3 Procurement]
+Procurement Spend = SUM ( fact_purchase_lines[ordered_spend] )
+Purchase Orders = DISTINCTCOUNT ( fact_purchase_lines[po_id] )
+PO Lines = COUNTROWS ( fact_purchase_lines )
+Supplier Spend Share = DIVIDE ( [Procurement Spend], CALCULATE ( [Procurement Spend], REMOVEFILTERS ( dim_supplier ) ) )
+Spend on Ledger Exception Items = CALCULATE ( [Procurement Spend], KEEPFILTERS ( dim_stock_item[ledger_status] = "Ledger exception" ) )
+Exception Spend Share = DIVIDE ( [Spend on Ledger Exception Items], [Procurement Spend] )
+Supplier On-Time Rate = AVERAGE ( fact_purchase_lines[is_on_time] )
+Avg Actual Lead Days = AVERAGE ( fact_purchase_lines[actual_lead_days] )
+Avg Promised Lead Days = AVERAGE ( fact_purchase_lines[expected_lead_days] )
+Avg Master Lead Days = AVERAGE ( fact_purchase_lines[master_lead_days] )
+Unit Fill Rate = DIVIDE ( SUM ( fact_purchase_lines[received_outers] ), SUM ( fact_purchase_lines[ordered_outers] ) )
+Short-Received Lines = SUM ( fact_purchase_lines[is_short_received] )
+
+// ---------------------------------------------------------------- [4 Stock ledger]
+Received Units (ledger) = SUM ( dim_stock_item[receipt_units] )
+Issued Units (ledger) = SUM ( dim_stock_item[issue_units] )
+Receipts per Unit Issued = DIVIDE ( [Received Units (ledger)], [Issued Units (ledger)] )
+Monthly Receipts (units) = SUM ( fact_inventory_monthly[receipt_units] )
+Monthly Issues (units) = SUM ( fact_inventory_monthly[issue_units] )

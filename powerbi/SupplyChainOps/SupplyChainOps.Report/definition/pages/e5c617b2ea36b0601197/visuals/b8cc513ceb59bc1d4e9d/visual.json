@@ -1,0 +1,170 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "b8cc513ceb59bc1d4e9d",
+  "position": {
+    "x": 856,
+    "y": 196,
+    "z": 41,
+    "height": 470,
+    "width": 400,
+    "tabOrder": 41
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "stock_item_name"
+                }
+              },
+              "queryRef": "dim_stock_item.stock_item_name",
+              "nativeQueryRef": "stock_item_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "ledger_status"
+                }
+              },
+              "queryRef": "dim_stock_item.ledger_status",
+              "nativeQueryRef": "ledger_status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "stock_cover_band"
+                }
+              },
+              "queryRef": "dim_stock_item.stock_cover_band",
+              "nativeQueryRef": "stock_cover_band"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "master_lead_days"
+                }
+              },
+              "queryRef": "dim_stock_item.master_lead_days",
+              "nativeQueryRef": "master_lead_days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "unit_price"
+                }
+              },
+              "queryRef": "dim_stock_item.unit_price",
+              "nativeQueryRef": "unit_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "unit_cost"
+                }
+              },
+              "queryRef": "dim_stock_item.unit_cost",
+              "nativeQueryRef": "unit_cost"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_stock_item"
+                    }
+                  },
+                  "Property": "reorder_level"
+                }
+              },
+              "queryRef": "dim_stock_item.reorder_level",
+              "nativeQueryRef": "reorder_level"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Item profile'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Item profile'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

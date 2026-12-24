@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "e5c617b2ea36b0601197",
+  "displayName": "Item Detail",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "pageBinding": {
+    "name": "17b493874bfbcbba624b",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "6b2eafab9da67f8dc8d9",
+        "boundFilter": "c762de3864f404953e6c",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_stock_item"
+              }
+            },
+            "Property": "stock_item_id"
+          }
+        }
+      }
+    ]
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c762de3864f404953e6c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_stock_item"
+              }
+            },
+            "Property": "stock_item_id"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

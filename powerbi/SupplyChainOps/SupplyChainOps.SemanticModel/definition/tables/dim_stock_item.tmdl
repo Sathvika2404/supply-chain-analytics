@@ -1,0 +1,163 @@
+table dim_stock_item
+
+	column stock_item_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: stock_item_id
+
+	column stock_item_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: stock_item_name
+
+	column supplier_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column color
+		dataType: string
+		summarizeBy: none
+		sourceColumn: color
+
+	column primary_stock_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: primary_stock_group
+
+	column unit_package
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit_package
+
+	column outer_package
+		dataType: string
+		summarizeBy: none
+		sourceColumn: outer_package
+
+	column quantity_per_outer
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity_per_outer
+
+	column master_lead_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: master_lead_days
+
+	column is_chiller_stock
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_chiller_stock
+
+	column unit_price
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column unit_cost
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: unit_cost
+
+	column reorder_level
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: reorder_level
+
+	column target_stock_level
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: target_stock_level
+
+	column on_hand_units
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: on_hand_units
+
+	column receipt_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: receipt_units
+
+	column issue_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: issue_units
+
+	column adjustment_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: adjustment_units
+
+	column implied_opening_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: implied_opening_units
+
+	column ledger_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ledger_status
+
+	column issue_units_365
+		dataType: double
+		summarizeBy: none
+		sourceColumn: issue_units_365
+
+	column avg_daily_demand
+		dataType: double
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: avg_daily_demand
+
+	column backorder_lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: backorder_lines
+
+	column inventory_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: inventory_value
+
+	column days_of_supply
+		dataType: double
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: days_of_supply
+
+	column excess_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: excess_units
+
+	column excess_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: excess_value
+
+	column gross_margin_pct
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		sourceColumn: gross_margin_pct
+
+	column stock_cover_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: stock_cover_band
+
+	partition dim_stock_item = m
+		mode: import
+		source =
+				// dim_stock_item: source data/processed/dim_stock_item.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_stock_item.parquet"))
+				in
+				    Source
+

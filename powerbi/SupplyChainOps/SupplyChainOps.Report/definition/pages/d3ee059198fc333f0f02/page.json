@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "d3ee059198fc333f0f02",
+  "displayName": "Fulfilment & Backorders",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

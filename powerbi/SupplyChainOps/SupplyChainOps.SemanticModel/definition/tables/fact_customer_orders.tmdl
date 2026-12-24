@@ -1,0 +1,82 @@
+table fact_customer_orders
+
+	column customer_order_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_order_id
+
+	column customer_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column expected_delivery_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: expected_delivery_date
+
+	column first_delivered_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: first_delivered_date
+
+	column lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: lines
+
+	column backordered_lines
+		dataType: double
+		summarizeBy: none
+		sourceColumn: backordered_lines
+
+	column order_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: order_value
+
+	column is_split
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_split
+
+	column is_open
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_open
+
+	column is_first_delivery_on_time
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_first_delivery_on_time
+
+	column is_otif
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_otif
+
+	column days_to_complete
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: days_to_complete
+
+	partition fact_customer_orders = m
+		mode: import
+		source =
+				// fact_customer_orders: source data/processed/fact_customer_orders.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_customer_orders.parquet"))
+				in
+				    Source
+

@@ -1,0 +1,248 @@
+/// Home table for every report measure (see powerbi/measures.dax).
+table _Measures
+
+	measure 'Customer Orders' = COUNTROWS ( fact_customer_orders )
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure 'Split Orders' = SUM ( fact_customer_orders[is_split] )
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure 'In-Full Rate' = 1 - DIVIDE ( [Split Orders], [Customer Orders] )
+		formatString: 0.0%
+		displayFolder: Fulfilment
+
+	measure 'OTIF Rate' = AVERAGE ( fact_customer_orders[is_otif] )
+		formatString: 0.0%
+		displayFolder: Fulfilment
+
+	measure 'First Delivery On-Time Rate' = AVERAGE ( fact_customer_orders[is_first_delivery_on_time] )
+		formatString: 0.0%
+		displayFolder: Fulfilment
+
+	measure 'Order Value' = SUM ( fact_customer_orders[order_value] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Fulfilment
+
+	measure 'Order Lines' = COUNTROWS ( fact_order_lines )
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure 'Backordered Lines' = SUM ( fact_order_lines[is_backorder_line] )
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure 'Backorder Line Rate' = DIVIDE ( [Backordered Lines], [Order Lines] )
+		formatString: 0.0%
+		displayFolder: Fulfilment
+
+	measure 'Backorder Line Share' = DIVIDE ( [Backordered Lines], CALCULATE ( [Backordered Lines], REMOVEFILTERS ( dim_stock_item ) ) )
+		formatString: 0.0%
+		displayFolder: Fulfilment
+
+	measure 'Avg Days to Complete (split)' = CALCULATE ( AVERAGE ( fact_customer_orders[days_to_complete] ), KEEPFILTERS ( fact_customer_orders[is_split] = 1 ) )
+		formatString: #,0.0
+		displayFolder: Fulfilment
+
+	measure 'Median Days to Complete (split)' = CALCULATE ( MEDIAN ( fact_customer_orders[days_to_complete] ), KEEPFILTERS ( fact_customer_orders[is_split] = 1 ) )
+		formatString: #,0.0
+		displayFolder: Fulfilment
+
+	measure 'Open Backorders' =
+			CALCULATE (
+			    DISTINCTCOUNT ( fact_order_lines[order_id] ),
+			    KEEPFILTERS ( fact_order_lines[is_open] = 1 ),
+			    KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" )
+			)
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure 'Open Backorder Value' =
+			CALCULATE (
+			    SUM ( fact_order_lines[line_value] ),
+			    KEEPFILTERS ( fact_order_lines[is_open] = 1 ),
+			    KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" )
+			)
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Fulfilment
+
+	measure 'Customers Waiting' =
+			CALCULATE (
+			    DISTINCTCOUNT ( fact_order_lines[customer_id] ),
+			    KEEPFILTERS ( fact_order_lines[is_open] = 1 ),
+			    KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" )
+			)
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure 'Oldest Open Backorder' = CALCULATE ( MIN ( fact_order_lines[order_date] ), KEEPFILTERS ( fact_order_lines[is_open] = 1 ), KEEPFILTERS ( fact_order_lines[order_type] = "Backorder" ) )
+		formatString: yyyy-mm-dd
+		displayFolder: Fulfilment
+
+	measure 'Delivered Orders (band)' = SUM ( a08_late_delivery_distribution[delivered_orders] )
+		formatString: #,0
+		displayFolder: Fulfilment
+
+	measure Items = COUNTROWS ( dim_stock_item )
+		formatString: #,0
+		displayFolder: Inventory
+
+	measure 'Ledger Exception Items' = CALCULATE ( [Items], KEEPFILTERS ( dim_stock_item[ledger_status] = "Ledger exception" ) )
+		formatString: #,0
+		displayFolder: Inventory
+
+	measure 'On Hand Units' = SUM ( dim_stock_item[on_hand_units] )
+		formatString: #,0
+		displayFolder: Inventory
+
+	measure 'Inventory Value' = SUM ( dim_stock_item[inventory_value] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure 'Excess Inventory Value' = SUM ( dim_stock_item[excess_value] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure 'Excess Share' = DIVIDE ( [Excess Inventory Value], [Inventory Value] )
+		formatString: 0.0%
+		displayFolder: Inventory
+
+	measure 'Median Days of Supply' = CALCULATE ( MEDIAN ( dim_stock_item[days_of_supply] ), KEEPFILTERS ( dim_stock_item[ledger_status] = "Reconciles" ) )
+		formatString: #,0.0
+		displayFolder: Inventory
+
+	measure 'Carrying Cost Rate' = SELECTEDVALUE ( param_carrying_cost[carrying_cost_rate], 0.20 )
+		formatString: 0.0%
+		displayFolder: Inventory
+
+	measure 'Annual Carrying Cost of Excess (scenario)' = [Excess Inventory Value] * [Carrying Cost Rate]
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure Revenue = SUM ( fact_sales_lines[revenue] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure COGS = SUM ( fact_sales_lines[cogs] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure 'Gross Profit' = SUM ( fact_sales_lines[gross_profit] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure 'Gross Margin %' = DIVIDE ( [Gross Profit], [Revenue] )
+		formatString: 0.0%
+		displayFolder: Inventory
+
+	measure 'COGS (reconciling items)' = CALCULATE ( [COGS], KEEPFILTERS ( dim_stock_item[ledger_status] = "Reconciles" ) )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure 'Months with Stock' = CALCULATE ( DISTINCTCOUNT ( fact_inventory_monthly[month_start] ), NOT ISBLANK ( fact_inventory_monthly[closing_value] ) )
+		formatString: #,0
+		displayFolder: Inventory
+
+	measure 'Avg Inventory Value (month-end)' =
+			AVERAGEX (
+			    VALUES ( dim_date[month_start] ),
+			    CALCULATE ( SUM ( fact_inventory_monthly[closing_value] ), KEEPFILTERS ( dim_stock_item[ledger_status] = "Reconciles" ) )
+			)
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Inventory
+
+	measure 'Inventory Turnover' = DIVIDE ( [COGS (reconciling items)], [Avg Inventory Value (month-end)] )
+		formatString: 0.000
+		displayFolder: Inventory
+
+	measure 'Annualised Turnover' = DIVIDE ( [Inventory Turnover] * 12, [Months with Stock] )
+		formatString: 0.000
+		displayFolder: Inventory
+
+	measure 'Days Inventory Outstanding' = DIVIDE ( 365, [Annualised Turnover] )
+		formatString: #,0.0
+		displayFolder: Inventory
+
+	measure 'Procurement Spend' = SUM ( fact_purchase_lines[ordered_spend] )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Procurement
+
+	measure 'Purchase Orders' = DISTINCTCOUNT ( fact_purchase_lines[po_id] )
+		formatString: #,0
+		displayFolder: Procurement
+
+	measure 'PO Lines' = COUNTROWS ( fact_purchase_lines )
+		formatString: #,0
+		displayFolder: Procurement
+
+	measure 'Supplier Spend Share' = DIVIDE ( [Procurement Spend], CALCULATE ( [Procurement Spend], REMOVEFILTERS ( dim_supplier ) ) )
+		formatString: 0.0%
+		displayFolder: Procurement
+
+	measure 'Spend on Ledger Exception Items' = CALCULATE ( [Procurement Spend], KEEPFILTERS ( dim_stock_item[ledger_status] = "Ledger exception" ) )
+		formatString: $#,0;($#,0);$#,0
+		displayFolder: Procurement
+
+	measure 'Exception Spend Share' = DIVIDE ( [Spend on Ledger Exception Items], [Procurement Spend] )
+		formatString: 0.0%
+		displayFolder: Procurement
+
+	measure 'Supplier On-Time Rate' = AVERAGE ( fact_purchase_lines[is_on_time] )
+		formatString: 0.0%
+		displayFolder: Procurement
+
+	measure 'Avg Actual Lead Days' = AVERAGE ( fact_purchase_lines[actual_lead_days] )
+		formatString: #,0.0
+		displayFolder: Procurement
+
+	measure 'Avg Promised Lead Days' = AVERAGE ( fact_purchase_lines[expected_lead_days] )
+		formatString: #,0.0
+		displayFolder: Procurement
+
+	measure 'Avg Master Lead Days' = AVERAGE ( fact_purchase_lines[master_lead_days] )
+		formatString: #,0.0
+		displayFolder: Procurement
+
+	measure 'Unit Fill Rate' = DIVIDE ( SUM ( fact_purchase_lines[received_outers] ), SUM ( fact_purchase_lines[ordered_outers] ) )
+		formatString: 0.0%
+		displayFolder: Procurement
+
+	measure 'Short-Received Lines' = SUM ( fact_purchase_lines[is_short_received] )
+		formatString: #,0
+		displayFolder: Procurement
+
+	measure 'Received Units (ledger)' = SUM ( dim_stock_item[receipt_units] )
+		formatString: #,0
+		displayFolder: Stock ledger
+
+	measure 'Issued Units (ledger)' = SUM ( dim_stock_item[issue_units] )
+		formatString: #,0
+		displayFolder: Stock ledger
+
+	measure 'Receipts per Unit Issued' = DIVIDE ( [Received Units (ledger)], [Issued Units (ledger)] )
+		formatString: 0.000
+		displayFolder: Stock ledger
+
+	measure 'Monthly Receipts (units)' = SUM ( fact_inventory_monthly[receipt_units] )
+		formatString: #,0
+		displayFolder: Stock ledger
+
+	measure 'Monthly Issues (units)' = SUM ( fact_inventory_monthly[issue_units] )
+		formatString: #,0
+		displayFolder: Stock ledger
+
+	column Placeholder
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Placeholder = text], {})
+				in
+				    Source
+

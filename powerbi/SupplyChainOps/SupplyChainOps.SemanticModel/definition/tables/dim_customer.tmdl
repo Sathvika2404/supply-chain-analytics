@@ -1,0 +1,41 @@
+table dim_customer
+
+	column customer_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column customer_category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_category
+
+	column buying_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: buying_group
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column state_province
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state_province
+
+	column sales_territory
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sales_territory
+
+	partition dim_customer = m
+		mode: import
+		source =
+				// dim_customer: source data/processed/dim_customer.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_customer.parquet"))
+				in
+				    Source
+

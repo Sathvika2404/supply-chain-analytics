@@ -1,0 +1,46 @@
+table a06_lead_time_gap
+
+	column master_lead_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: master_lead_days
+
+	column po_lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: po_lines
+
+	column items
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: items
+
+	column avg_promised_lead_days
+		dataType: double
+		summarizeBy: none
+		sourceColumn: avg_promised_lead_days
+
+	column avg_actual_lead_days
+		dataType: double
+		summarizeBy: none
+		sourceColumn: avg_actual_lead_days
+
+	column max_actual_lead_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: max_actual_lead_days
+
+	column avg_overstatement_days
+		dataType: double
+		summarizeBy: none
+		sourceColumn: avg_overstatement_days
+
+	partition a06_lead_time_gap = m
+		mode: import
+		source =
+				// a06_lead_time_gap: source data/processed/a06_lead_time_gap.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "a06_lead_time_gap.parquet"))
+				in
+				    Source
+

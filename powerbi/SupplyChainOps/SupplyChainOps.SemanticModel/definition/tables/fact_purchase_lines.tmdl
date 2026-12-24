@@ -1,0 +1,126 @@
+table fact_purchase_lines
+
+	column po_line_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: po_line_id
+
+	column po_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: po_id
+
+	column supplier_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column stock_item_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: stock_item_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column expected_delivery_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: expected_delivery_date
+
+	column receipt_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: receipt_date
+
+	column ordered_outers
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: ordered_outers
+
+	column received_outers
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: received_outers
+
+	column ordered_units
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: ordered_units
+
+	column received_units
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: received_units
+
+	column price_per_outer
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: price_per_outer
+
+	column ordered_spend
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: ordered_spend
+
+	column received_spend
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: received_spend
+
+	column master_lead_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: master_lead_days
+
+	column is_finalized
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_finalized
+
+	column expected_lead_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: expected_lead_days
+
+	column actual_lead_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: actual_lead_days
+
+	column is_open
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_open
+
+	column is_on_time
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_on_time
+
+	column is_short_received
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_short_received
+
+	partition fact_purchase_lines = m
+		mode: import
+		source =
+				// fact_purchase_lines: source data/processed/fact_purchase_lines.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_purchase_lines.parquet"))
+				in
+				    Source
+

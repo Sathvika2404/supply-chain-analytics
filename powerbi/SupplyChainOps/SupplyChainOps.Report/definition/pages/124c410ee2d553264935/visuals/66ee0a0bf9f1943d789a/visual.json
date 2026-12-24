@@ -1,0 +1,112 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "66ee0a0bf9f1943d789a",
+  "position": {
+    "x": 24,
+    "y": 468,
+    "z": 41,
+    "height": 220,
+    "width": 1232,
+    "tabOrder": 41
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "What the data shows",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#0B1F3A",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "For 218 items, opening stock + receipts − issues ± stocktake adjustments equals today's on-hand stock. For these 9 it cannot: the ledger records 103 to 811 units received for every unit sold, yet stock on hand is 3 to 50 units and customers wait months. No opening balance makes the ledger reconcile.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#0B1F3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "What to do (proposals)",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#0B1F3A",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "1. Hold new purchase orders for these items until receiving is reconciled (three-way match: PO, goods receipt, supplier invoice). 2. Physical count of the 9 items. 3. Trace receipts into putaway: are goods booked to the wrong item or location? 4. Release the 3,080 open backorders as stock is found.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#0B1F3A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "WideWorldImporters is simulated, so the cause here is an artefact of the generator. In a real business this pattern points to receiving errors, mis-keyed units of measure, or loss, and is escalated.",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#5B6B82",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

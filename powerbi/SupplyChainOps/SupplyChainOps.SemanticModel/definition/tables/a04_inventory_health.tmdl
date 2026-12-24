@@ -1,0 +1,49 @@
+table a04_inventory_health
+
+	column stock_cover_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: stock_cover_band
+
+	column items
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: items
+
+	column on_hand_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: on_hand_units
+
+	column inventory_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: inventory_value
+
+	column excess_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: excess_value
+
+	column median_days_of_supply
+		dataType: double
+		summarizeBy: none
+		sourceColumn: median_days_of_supply
+
+	column cost_of_issues_365
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: cost_of_issues_365
+
+	partition a04_inventory_health = m
+		mode: import
+		source =
+				// a04_inventory_health: source data/processed/a04_inventory_health.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "a04_inventory_health.parquet"))
+				in
+				    Source
+

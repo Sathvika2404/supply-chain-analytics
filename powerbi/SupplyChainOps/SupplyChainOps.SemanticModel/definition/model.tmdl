@@ -1,0 +1,31 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder", "dim_date", "dim_supplier", "dim_customer", "dim_stock_item", "fact_order_lines", "fact_customer_orders", "fact_purchase_lines", "fact_sales_lines", "fact_inventory_monthly", "a04_inventory_health", "a06_lead_time_gap", "a08_late_delivery_distribution", "a09_inventory_turnover", "param_carrying_cost", "_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_date
+ref table dim_supplier
+ref table dim_customer
+ref table dim_stock_item
+ref table fact_order_lines
+ref table fact_customer_orders
+ref table fact_purchase_lines
+ref table fact_sales_lines
+ref table fact_inventory_monthly
+ref table a04_inventory_health
+ref table a06_lead_time_gap
+ref table a08_late_delivery_distribution
+ref table a09_inventory_turnover
+ref table param_carrying_cost
+ref table _Measures
+
+ref cultureInfo en-US

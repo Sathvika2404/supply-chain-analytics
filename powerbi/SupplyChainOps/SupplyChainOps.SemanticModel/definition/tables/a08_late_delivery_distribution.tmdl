@@ -1,0 +1,31 @@
+table a08_late_delivery_distribution
+
+	column order_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_type
+
+	column lateness_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: lateness_band
+
+	column delivered_orders
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: delivered_orders
+
+	column median_days_late
+		dataType: double
+		summarizeBy: none
+		sourceColumn: median_days_late
+
+	partition a08_late_delivery_distribution = m
+		mode: import
+		source =
+				// a08_late_delivery_distribution: source data/processed/a08_late_delivery_distribution.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "a08_late_delivery_distribution.parquet"))
+				in
+				    Source
+

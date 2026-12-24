@@ -1,0 +1,100 @@
+table fact_order_lines
+
+	column order_line_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_line_id
+
+	column order_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column customer_order_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_order_id
+
+	column order_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_type
+
+	column customer_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column stock_item_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: stock_item_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column expected_delivery_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: expected_delivery_date
+
+	column delivered_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: delivered_date
+
+	column quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column unit_price
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column line_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: line_value
+
+	column is_backorder_line
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_backorder_line
+
+	column is_open
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_open
+
+	column is_on_time
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_on_time
+
+	column days_late
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: days_late
+
+	partition fact_order_lines = m
+		mode: import
+		source =
+				// fact_order_lines: source data/processed/fact_order_lines.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_order_lines.parquet"))
+				in
+				    Source
+

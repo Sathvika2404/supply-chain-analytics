@@ -1,0 +1,2 @@
+/// Folder holding the processed Parquet files (ends with a backslash).
+expression DataFolder = "C:\Users\DELL\portfolio-workspace\supply-chain-analytics\data\processed\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]

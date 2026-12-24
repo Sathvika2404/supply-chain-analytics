@@ -1,0 +1,272 @@
+[
+  {
+    "id": "C01",
+    "label": "Customer orders, all",
+    "measure": "Customer Orders",
+    "expected": 66057.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Customer Orders]))"
+  },
+  {
+    "id": "C02",
+    "label": "OTIF rate, all",
+    "measure": "OTIF Rate",
+    "expected": 0.8892627112222474,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([OTIF Rate]))"
+  },
+  {
+    "id": "C03",
+    "label": "OTIF rate 2015",
+    "measure": "OTIF Rate",
+    "expected": 0.884986325032388,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([OTIF Rate], dim_date[year] = 2015))"
+  },
+  {
+    "id": "C04",
+    "label": "In-full rate, all",
+    "measure": "In-Full Rate",
+    "expected": 0.8895499341477815,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([In-Full Rate]))"
+  },
+  {
+    "id": "C05",
+    "label": "First-delivery on-time rate",
+    "measure": "First Delivery On-Time Rate",
+    "expected": 0.9997726273665701,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([First Delivery On-Time Rate]))"
+  },
+  {
+    "id": "C06",
+    "label": "Split orders 2014",
+    "measure": "Split Orders",
+    "expected": 2108.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Split Orders], dim_date[year] = 2014))"
+  },
+  {
+    "id": "C07",
+    "label": "Backordered lines, all",
+    "measure": "Backordered Lines",
+    "expected": 7651.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Backordered Lines]))"
+  },
+  {
+    "id": "C08",
+    "label": "Backorder line share, 9 exception items",
+    "measure": "Backorder Line Share",
+    "expected": 0.9783034897399033,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Backorder Line Share], dim_stock_item[ledger_status] = \"Ledger exception\"))"
+  },
+  {
+    "id": "C09",
+    "label": "Open backorders",
+    "measure": "Open Backorders",
+    "expected": 3080.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Open Backorders]))"
+  },
+  {
+    "id": "C10",
+    "label": "Open backorder value",
+    "measure": "Open Backorder Value",
+    "expected": 5354719.199999999,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Open Backorder Value]))"
+  },
+  {
+    "id": "C11",
+    "label": "Customers waiting on a backorder",
+    "measure": "Customers Waiting",
+    "expected": 653.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Customers Waiting]))"
+  },
+  {
+    "id": "C12",
+    "label": "Median days to complete a split order",
+    "measure": "Median Days to Complete (split)",
+    "expected": 8.0,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Median Days to Complete (split)]))"
+  },
+  {
+    "id": "C13",
+    "label": "Average days to complete a split order",
+    "measure": "Avg Days to Complete (split)",
+    "expected": 70.207779886148,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Avg Days to Complete (split)]))"
+  },
+  {
+    "id": "C14",
+    "label": "Items",
+    "measure": "Items",
+    "expected": 227.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Items]))"
+  },
+  {
+    "id": "C15",
+    "label": "Ledger exception items",
+    "measure": "Ledger Exception Items",
+    "expected": 9.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Ledger Exception Items]))"
+  },
+  {
+    "id": "C16",
+    "label": "Inventory value",
+    "measure": "Inventory Value",
+    "expected": 475279296.35,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Inventory Value]))"
+  },
+  {
+    "id": "C17",
+    "label": "Excess inventory value",
+    "measure": "Excess Inventory Value",
+    "expected": 449349962.25,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Excess Inventory Value]))"
+  },
+  {
+    "id": "C18",
+    "label": "Excess share",
+    "measure": "Excess Share",
+    "expected": 0.9454440067153579,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Excess Share]))"
+  },
+  {
+    "id": "C19",
+    "label": "Median days of supply (reconciling items)",
+    "measure": "Median Days of Supply",
+    "expected": 5731.412265949415,
+    "tolerance": 1e-06,
+    "kind": "pct6",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Median Days of Supply]))"
+  },
+  {
+    "id": "C20",
+    "label": "Annualised turnover 2015",
+    "measure": "Annualised Turnover",
+    "expected": 0.05307584914413754,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Annualised Turnover], dim_date[year] = 2015))"
+  },
+  {
+    "id": "C21",
+    "label": "Annualised turnover 2016 (Jan-May)",
+    "measure": "Annualised Turnover",
+    "expected": 0.05611008112758651,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Annualised Turnover], dim_date[year] = 2016))"
+  },
+  {
+    "id": "C22",
+    "label": "Revenue, all",
+    "measure": "Revenue",
+    "expected": 172261341.19999963,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Revenue]))"
+  },
+  {
+    "id": "C23",
+    "label": "Gross margin %, all",
+    "measure": "Gross Margin %",
+    "expected": 0.4976692988850359,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Gross Margin %]))"
+  },
+  {
+    "id": "C24",
+    "label": "Procurement spend, all",
+    "measure": "Procurement Spend",
+    "expected": 946715166.4999998,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Procurement Spend]))"
+  },
+  {
+    "id": "C25",
+    "label": "Procurement spend 2015",
+    "measure": "Procurement Spend",
+    "expected": 422434268.1,
+    "tolerance": 0.01,
+    "kind": "usd",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Procurement Spend], dim_date[year] = 2015))"
+  },
+  {
+    "id": "C26",
+    "label": "Exception spend share",
+    "measure": "Exception Spend Share",
+    "expected": 0.9996716704126024,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Exception Spend Share]))"
+  },
+  {
+    "id": "C27",
+    "label": "Supplier spend share, Fabrikam",
+    "measure": "Supplier Spend Share",
+    "expected": 0.7179527190980096,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Supplier Spend Share], dim_supplier[supplier_name] = \"Fabrikam, Inc.\"))"
+  },
+  {
+    "id": "C28",
+    "label": "Average actual lead days",
+    "measure": "Avg Actual Lead Days",
+    "expected": 1.438741325675999,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Avg Actual Lead Days]))"
+  },
+  {
+    "id": "C29",
+    "label": "Average item-master lead days",
+    "measure": "Avg Master Lead Days",
+    "expected": 9.819768136727621,
+    "tolerance": 1e-09,
+    "kind": "pct",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Avg Master Lead Days]))"
+  },
+  {
+    "id": "C30",
+    "label": "Received units, 9 exception items",
+    "measure": "Received Units (ledger)",
+    "expected": 139392817.0,
+    "tolerance": 0,
+    "kind": "count",
+    "dax": "EVALUATE ROW(\"v\", CALCULATE([Received Units (ledger)], dim_stock_item[ledger_status] = \"Ledger exception\"))"
+  }
+]

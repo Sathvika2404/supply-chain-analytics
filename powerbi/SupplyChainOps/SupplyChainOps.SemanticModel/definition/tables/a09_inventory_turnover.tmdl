@@ -1,0 +1,54 @@
+table a09_inventory_turnover
+
+	column year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
+
+	column months
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: months
+
+	column avg_inventory_value
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: avg_inventory_value
+
+	column cogs
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: cogs
+
+	column revenue
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: revenue
+
+	column turnover
+		dataType: double
+		summarizeBy: none
+		sourceColumn: turnover
+
+	column annualised_turnover
+		dataType: double
+		summarizeBy: none
+		sourceColumn: annualised_turnover
+
+	column days_inventory_outstanding
+		dataType: double
+		summarizeBy: none
+		sourceColumn: days_inventory_outstanding
+
+	partition a09_inventory_turnover = m
+		mode: import
+		source =
+				// a09_inventory_turnover: source data/processed/a09_inventory_turnover.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "a09_inventory_turnover.parquet"))
+				in
+				    Source
+

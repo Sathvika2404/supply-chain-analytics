@@ -1,0 +1,64 @@
+table fact_sales_lines
+
+	column invoice_line_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: invoice_line_id
+
+	column invoice_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: invoice_id
+
+	column invoice_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		summarizeBy: none
+		sourceColumn: invoice_date
+
+	column customer_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column stock_item_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: stock_item_id
+
+	column quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column revenue
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: revenue
+
+	column gross_profit
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: gross_profit
+
+	column cogs
+		dataType: double
+		formatString: $#,0;($#,0);$#,0
+		summarizeBy: none
+		sourceColumn: cogs
+
+	partition fact_sales_lines = m
+		mode: import
+		source =
+				// fact_sales_lines: source data/processed/fact_sales_lines.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_sales_lines.parquet"))
+				in
+				    Source
+

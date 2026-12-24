@@ -1,0 +1,36 @@
+table dim_supplier
+
+	column supplier_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column supplier_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+	column supplier_category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: supplier_category
+
+	column payment_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: payment_days
+
+	column delivery_method
+		dataType: string
+		summarizeBy: none
+		sourceColumn: delivery_method
+
+	partition dim_supplier = m
+		mode: import
+		source =
+				// dim_supplier: source data/processed/dim_supplier.parquet (column types are preserved from Parquet)
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_supplier.parquet"))
+				in
+				    Source
+

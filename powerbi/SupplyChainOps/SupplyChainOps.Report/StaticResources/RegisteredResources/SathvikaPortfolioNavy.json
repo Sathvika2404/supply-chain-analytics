@@ -1,0 +1,103 @@
+{
+  "name": "Sathvika Portfolio — Navy",
+  "dataColors": [
+    "#1F4E9A",
+    "#0B1F3A",
+    "#B08D57",
+    "#5B8BD0",
+    "#94A3B8",
+    "#3E6FB8",
+    "#D1B07A",
+    "#CBD5E1"
+  ],
+  "good": "#1F7A4D",
+  "neutral": "#94A3B8",
+  "bad": "#B4532A",
+  "maximum": "#0B1F3A",
+  "center": "#94A3B8",
+  "minimum": "#F5F7FA",
+  "background": "#FFFFFF",
+  "foreground": "#0B1F3A",
+  "tableAccent": "#1F4E9A",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B1F3A"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#5B6B82"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DDE3EA"
+              }
+            },
+            "radius": 6
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#0B1F3A"
+              }
+            },
+            "fontSize": 12,
+            "alignment": "left"
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
