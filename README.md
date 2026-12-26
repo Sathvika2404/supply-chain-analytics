@@ -60,7 +60,6 @@ pytest -q
 | `snowflake/` | setup, transpiler, generated SQL, how-to |
 | `powerbi/` | PBIP report, Power Query, `measures.dax`, theme, reconciliation, build guide |
 | `docs/` | 01 problem … 10 testing |
-| `learning/` | walkthrough, interview Q&A, exercises, skills checklist, pitch, resume bullets |
 
 ## Documentation
 [Problem](docs/01_business_problem.md) · [Dictionary](docs/02_data_dictionary.md) · [Quality](docs/03_data_quality.md) ·
@@ -68,6 +67,5 @@ pytest -q
 [Findings](docs/07_findings.md) · [Recommendations](docs/08_recommendations.md) ·
 [Limitations](docs/09_assumptions_limitations.md) · [Testing](docs/10_testing_validation.md)
 
-## License and authorship
-Code: MIT. Data: WideWorldImporters, MIT (Microsoft) — [DATA_LICENSE.md](DATA_LICENSE.md). Built with AI assistance —
-see [AUTHORSHIP.md](AUTHORSHIP.md).
+## License
+Code: MIT. Data: WideWorldImporters, MIT (Microsoft) — [DATA_LICENSE.md](DATA_LICENSE.md).
